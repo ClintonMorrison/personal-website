@@ -5,7 +5,7 @@ Clint's website: https://clintonmorrison.com
 ### Running locally
 First time setup (Macbook):
 ```bash
-brew install mysql pkg-config
+brew install sass/sass/sass
 ```
 
 To run the server in local dev mode:

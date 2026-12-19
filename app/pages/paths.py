@@ -65,9 +65,7 @@ paths = {
       'description': 'I created a simple HTML5 application which shows a field of stars. I think it looks quite interesting.'
   },
   'projects/avoid_the_shapes': {
-    'controller': 'pages.projects.avoid_the_shapes.controller',
     'template':   'pages/projects/avoid_the_shapes/index.html',
-    'dynamic':    True,
     'title':      'Avoid The Shapes',
     'og_type':    'game',
     'description': 'This is a simple yet fun web game created with HTML5 and JavaScript. The player controls a yellow circle and must avoid touching the other shapes. The longer the player survives the higher his score.'
@@ -82,19 +80,6 @@ paths = {
     'template':   'pages/projects/calculate/index.html',
     'title':      'Calculate!',
     'description': 'This is an online calculator that evaluates simple expressions as you type them. It supports addition, subtraction, multiplication, division, and exponentiation. The expression is converted into postfix form before it is evaluated.'
-  },
-  'projects/chatbot': {
-    'template':   'pages/projects/chat/index.html',
-    'title':      'Chat',
-    'description': 'A simple chat bot powered by Python'
-  },
-  'projects/chatbot/respond': {
-    'controller': 'pages.projects.chat.respond',
-    'template':   'pages/templates/blank.html',
-    'type':       'json',
-    'dynamic':    True,
-    'sitemap_exclude': True
-
   },
 
   'sitemap.xml': {
@@ -132,7 +117,6 @@ aliases = {
   'games': 'projects',
   'projects/space-defender': 'projects/space_defender', # support old link on HTML5 game website
   'projects/fluffy-chicken-adventures.html': 'projects/fluffy_chicken_adventures', # previously shared link to game (on Tumblr)
-  'chat': 'projects/chatbot'
 }
 
 # If key is requested, redirect to different path.

@@ -6,9 +6,7 @@ RUN \
   apt-get install -y software-properties-common && \
   apt-get install -y python3-pip && \
   apt-get install -y python3-venv && \
-  apt-get install -y libmysqlclient-dev && \
   apt-get install -y libssl-dev && \
-  apt-get install -y pkg-config && \
   apt-get install -y nginx && \
   apt-get install -y curl
 

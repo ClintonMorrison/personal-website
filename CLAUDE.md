@@ -6,7 +6,7 @@ Personal portfolio/resume website for clintonmorrison.com. Built with a custom P
 
 ## Tech Stack
 
-- Python 3, MySQL, uWSGI, Nginx, Docker, SASS, Skeleton CSS
+- Python 3, uWSGI, Nginx, Docker, SASS, Skeleton CSS
 
 ## Directory Structure
 

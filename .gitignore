@@ -25,3 +25,4 @@ venv/
 .vscode/
 .next/
 node_modules
+.DS_Store

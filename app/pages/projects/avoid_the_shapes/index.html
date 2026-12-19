@@ -10,17 +10,9 @@
   This game requires a browser that supports the HTML5 canvas tag to play this game.
 </canvas>
 
-<!-- Get high scores from database -->
+<!-- High scores used to be saved in the database and added here -->
 <script type="text/javascript">
   var scores = [];
-
-  [% for each score in scores %]
-    scores.push({
-      'game': '[[score.game]]',
-      'user': '[[score.name]]',
-      'score': '[[score.score]]'
-    });
-  [% end for each %]
 </script>
 
 
