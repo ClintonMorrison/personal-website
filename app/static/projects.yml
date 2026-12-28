@@ -4,7 +4,7 @@
   visible: True
   demo_type: link
   source_type: none
-  demo_url: https://scalemy.recipes/
+  demo_url: https://scalemyrecipes.clintonmorrison.com/
   short_description: A recipe scaling tool powered by AI.
   long_description: >
     Scale My Recipes lets you instantly adjust ingredient amounts for more or fewer servings.
